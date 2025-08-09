@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "84095168772",
+    "project_id": "personal-finance-app-e0e64",
+    "storage_bucket": "personal-finance-app-e0e64.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:84095168772:android:908800eab32a11df4ae051",
+        "android_client_info": {
+          "package_name": "com.example.personal_finance_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "84095168772-b5pcn7qi6a1ds6qv3vkokklnf1tapbtc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.personal_finance_app",
+            "certificate_hash": "bed2b9abac766849519e5ff4db00d2c44d5d9b82"
+          }
+        },
+        {
+          "client_id": "84095168772-2oi4i43q23tca0n6ksprhaq1qkfmh6mn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRTZ0qIa6XHHtZmUEECyskDXn9CfGyms4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "84095168772-1u6ngqvjk4i1fi4kb52vtppcgqlupcg6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "84095168772-3cgo7oo93udle0v5mmm4h2mgif6tbbot.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.personalFinanceApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
